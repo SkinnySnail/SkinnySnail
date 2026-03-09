@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi there! 👋 I'm SkinnySnail
 
-<!--
-**SkinnySnail/SkinnySnail** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile! I'm a passionate developer with experience in full-stack development and mobile applications.
 
-Here are some ideas to get you started:
+## 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building innovative solutions and collaborating on exciting projects. I'm constantly learning new technologies and improving my skills to create better software.
+
+## 💻 Skills
+
+- **Frontend**: React
+- **Backend**: Java Spring
+- **Programming Languages**: Python, Java
+- **Mobile Development**: Android
+
+## 🌱 Currently Learning
+
+- Advanced React patterns and optimization
+- Microservices architecture with Spring Boot
+- Cloud technologies and deployment strategies
+
+## 🤝 Collaborative Projects
+
+Here are some projects I've contributed to:
+
+- **[Cinema-Booking-System](https://github.com/nuyntai19/Cinema-Booking-System)** - A comprehensive cinema booking and management system
+- **[DailySelfie](https://github.com/qwqntp/DailySelfie)** - A mobile application for daily selfie tracking
+
+## 📫 Contact Me
+
+Feel free to reach out to me through any of the following channels:
+
+- **GitHub**: [@SkinnySnail](https://github.com/SkinnySnail)
+- **Email**: [dunguyendangkhoa12a8@gmail.com](mailto:dunguyendangkhoa12a8@gmail.com)
+
+---
+
+⭐️ From [SkinnySnail](https://github.com/SkinnySnail)
